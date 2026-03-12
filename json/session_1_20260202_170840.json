@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-02-02 17:08:40",
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "You: \"Hello! I'm here to help you prepare for your upcoming interviews. To get started, could you tell me what role you're preparing for and what excites you most about it?\"",
+      "technique": "Socratic Method"
+    },
+    {
+      "role": "user",
+      "content": "AI Engineer"
+    },
+    {
+      "role": "assistant",
+      "content": "You: \"Great choice! As an AI Engineer, you’ll likely work on complex projects. Can you share a specific project you've worked on that relates to AI? What was your role in that project?\"",
+      "technique": "Socratic Method"
+    },
+    {
+      "role": "user",
+      "content": "I worked on an an interview app that uses different llms to answer questions like chat gpt and my role in this project i was behind the making of everything happen"
+    },
+    {
+      "role": "assistant",
+      "content": "You: \"That sounds intriguing! Let's dive deeper into that project. What were some specific challenges you faced while developing the interview app? Can you describe one or two of those challenges?\"",
+      "technique": "Socratic Method"
+    },
+    {
+      "role": "user",
+      "content": "I really dont remember"
+    },
+    {
+      "role": "assistant",
+      "content": "You: \"That's okay! Sometimes recalling specific challenges can be difficult. Let’s try a different approach. What was the most complex feature or aspect of the app that you worked on? Why did you find it complex?\"",
+      "technique": "Socratic Method"
+    },
+    {
+      "role": "user",
+      "content": "I dont know ...how do i approach this question"
+    },
+    {
+      "role": "assistant",
+      "content": "You: \"It's completely understandable to feel uncertain. Let's break it down together. \n\nFirst, think about the different parts of the app. Was there a feature that required significant coding or integration with the LLMs? \n\nWhat specific technologies or tools did you use in this project? Can you recall any part where you had to troubleshoot or learn something new?\"",
+      "technique": "Socratic Method"
+    },
+    {
+      "role": "user",
+      "content": "Elaborate on this"
+    },
+    {
+      "role": "assistant",
+      "content": "You: \"Of course! Let’s start by focusing on the different components of your app. \n\n1. **Technologies and Tools:** What programming languages, frameworks, or libraries did you use while developing the app? Were there any specific tools for deploying or testing the application?\n\n2. **Feature Complexity:** Can you think of a feature that required more time or effort than others? For instance, did you implement natural language processing (NLP) capabilities? If so, what challenges did you encounter while integrating those?\n\n3. **Troubleshooting and Learning:** Reflect on a moment when something didn’t work as expected. What was the issue, and how did you go about resolving it? Did this experience teach you something new about AI development?\n\nBy thinking through these questions, do any specific situations come to mind where you faced challenges or had to innovate?\"",
+      "technique": "Socratic Method"
+    }
+  ],
+  "technique": "Socratic Method",
+  "persona": "Professional",
+  "difficulty": "Mid Level",
+  "num_questions": 5,
+  "questions_count": 5,
+  "tokens_used": 4010,
+  "cost": 0.0008,
+  "model": "gpt-4o-mini"
+}
